@@ -3,8 +3,3 @@ title: "CV"
 ---
 
 [Download CV (PDF)](files/cv.pdf){.cv-button}
-
-::: {.todo-note}
-**TODO:** the CV PDF has not been added yet, so the button above does not work.
-Save your CV as `files/cv.pdf` in this project folder and re-render the site.
-:::
