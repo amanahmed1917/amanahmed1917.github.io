@@ -2,3 +2,6 @@
 /.quarto/
 
 **/*.quarto_ipynb
+
+# macOS adds this folder-settings file everywhere; it should never be committed
+.DS_Store
