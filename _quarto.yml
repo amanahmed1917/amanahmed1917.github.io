@@ -15,7 +15,7 @@ website:
       - href: cv.qmd
         text: CV
   page-footer:
-    center: "© 2026 Aman Ahmed"
+    center: "© 2026 Aman Ahmed · [LinkedIn](https://www.linkedin.com/in/amanahmed19) · [GitHub](https://github.com/amanahmed1917)"
 
 format:
   html:
