@@ -19,6 +19,7 @@
   --bs-link-color-rgb: 15, 118, 110;
   --bs-link-hover-color: var(--teal-800);
   --bs-link-hover-color-rgb: 17, 94, 89;
+  --bs-code-color: var(--slate-700);   /* inline code, e.g. `files/cv.pdf` (was Bootstrap purple) */
 }
 
 body {
