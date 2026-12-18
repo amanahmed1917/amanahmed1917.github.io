@@ -1,0 +1,26 @@
+project:
+  type: website
+  # No output-dir set: Quarto builds into its default folder, _site/
+
+website:
+  title: "Aman Ahmed"
+  navbar:
+    background: light
+    search: false
+    right:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    center: "© 2026 Aman Ahmed"
+
+format:
+  html:
+    theme: default        # Quarto's plain Bootstrap theme; colours are set in styles.css
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    lang: en

@@ -1,0 +1,53 @@
+---
+title: "Projects"
+---
+
+<!--
+  HOW TO ADD A PROJECT: copy one whole project-card block below (from its opening
+  ":::" line to its closing ":::" line), paste it inside the project-grid block,
+  then edit the title, the finding and the three links.
+  Delete any link you don't have (for example, a project with no slides).
+
+  Everything below is a PLACEHOLDER. Titles start with "TODO:" and every link points
+  to "#" (nowhere) until you replace it with a real address.
+-->
+
+::: {.project-grid}
+
+::: {.project-card}
+### TODO: Project title one {.project-title}
+
+::: {.finding}
+TODO: one-line finding goes here.
+:::
+
+::: {.card-links}
+[Report](#) [Slides](#) [Code](#)
+:::
+:::
+
+::: {.project-card}
+### TODO: Project title two {.project-title}
+
+::: {.finding}
+TODO: one-line finding goes here.
+:::
+
+::: {.card-links}
+[Report](#) [Slides](#) [Code](#)
+:::
+:::
+
+::: {.project-card}
+### TODO: Project title three {.project-title}
+
+::: {.finding}
+TODO: one-line finding goes here.
+:::
+
+::: {.card-links}
+[Report](#) [Slides](#) [Code](#)
+:::
+:::
+
+:::

@@ -1,0 +1,130 @@
+/* Slate & Teal: light, minimal, no animations, no blue.
+   Slate text and headings, one teal accent for links, buttons and card highlights. */
+
+:root {
+  --slate-900: #1e293b;   /* headings */
+  --slate-700: #334155;   /* body text */
+  --slate-500: #64748b;   /* secondary text */
+  --slate-200: #e2e8f0;   /* borders */
+  --slate-50:  #f8fafc;   /* card background */
+  --teal-700:  #0f766e;   /* accent */
+  --teal-800:  #115e59;   /* accent, hover */
+
+  /* Point Bootstrap's built-in colour variables at the palette so no default blue remains */
+  --bs-body-color: var(--slate-700);
+  --bs-heading-color: var(--slate-900);
+  --bs-primary: var(--teal-700);
+  --bs-primary-rgb: 15, 118, 110;
+  --bs-link-color: var(--teal-700);
+  --bs-link-color-rgb: 15, 118, 110;
+  --bs-link-hover-color: var(--teal-800);
+  --bs-link-hover-color-rgb: 17, 94, 89;
+}
+
+body {
+  color: var(--slate-700);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .title {
+  color: var(--slate-900);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+a { color: var(--teal-700); }
+a:hover { color: var(--teal-800); }
+:focus-visible { outline: 2px solid var(--teal-700); outline-offset: 2px; }
+
+/* No animations anywhere */
+*, *::before, *::after { transition: none !important; animation: none !important; }
+html { scroll-behavior: auto !important; }
+
+/* ---- Navbar: plain white bar with a thin slate rule ---- */
+body .navbar {
+  --bs-navbar-color: var(--slate-700);
+  --bs-navbar-hover-color: var(--teal-700);
+  --bs-navbar-active-color: var(--teal-700);
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--slate-200);
+}
+body .navbar .navbar-brand,
+body .navbar .navbar-title { color: var(--slate-900); font-weight: 600; }
+body .navbar .navbar-nav .nav-link { color: var(--slate-700); }
+body .navbar .navbar-nav .nav-link:hover,
+body .navbar .navbar-nav .nav-link.active { color: var(--teal-700); }
+body .navbar .navbar-toggler { border-color: var(--slate-200); }
+
+/* ---- Footer ---- */
+.nav-footer {
+  border-top: 1px solid var(--slate-200);
+  color: var(--slate-500);
+}
+
+/* ---- Project cards ---- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.project-card {
+  background: var(--slate-50);
+  border: 1px solid var(--slate-200);
+  border-left: 4px solid var(--teal-700);   /* the teal highlight */
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card .project-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  border: 0;
+}
+
+.project-card p { margin: 0 0 0.75rem 0; }
+
+.project-card .finding { color: var(--slate-700); }
+
+.project-card .card-links {
+  margin-top: auto;           /* pins the links to the bottom of the card */
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.card-links a {
+  display: inline-block;
+  margin-right: 0.5rem;
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--teal-700);
+  border-radius: 999px;
+  color: var(--teal-700);
+  text-decoration: none;
+}
+.card-links a:hover { background: var(--teal-700); color: #ffffff; }
+
+/* ---- Buttons and placeholder notes ---- */
+.cv-button {
+  display: inline-block;
+  padding: 0.55rem 1.2rem;
+  background: var(--teal-700);
+  border: 1px solid var(--teal-700);
+  border-radius: 6px;
+  color: #ffffff !important;
+  font-weight: 500;
+  text-decoration: none;
+}
+.cv-button:hover { background: var(--teal-800); border-color: var(--teal-800); }
+
+.todo-note {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--slate-50);
+  border: 1px dashed var(--slate-500);
+  border-radius: 6px;
+  color: var(--slate-700);
+}
