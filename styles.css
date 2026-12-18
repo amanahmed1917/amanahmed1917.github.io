@@ -63,6 +63,10 @@ body .navbar .navbar-toggler { border-color: var(--slate-200); }
   color: var(--slate-500);
 }
 
+/* Footer links (LinkedIn, GitHub): Quarto colours these grey by default, so use the teal accent */
+body .nav-footer a { color: var(--teal-700); }
+body .nav-footer a:hover { color: var(--teal-800); }
+
 /* ---- Project cards ---- */
 .project-grid {
   display: grid;
