@@ -2,6 +2,6 @@
 title: "Aman Ahmed"
 ---
 
-I work in data and sustainability analytics, turning complex data into practical decisions.
+I work in data and sustainability analytics: experimentation, funnel analytics and unstructured data, turned into growth and go-to-market decisions.
 
-MITB student at SMU; previously in consulting and edtech.
+MITB (Data Science & Analytics) student at SMU; previously in industrial decarbonisation consulting, edtech and women's health.
