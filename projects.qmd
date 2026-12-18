@@ -3,51 +3,29 @@ title: "Projects"
 ---
 
 <!--
-  HOW TO ADD A PROJECT: copy one whole project-card block below (from its opening
-  ":::" line to its closing ":::" line), paste it inside the project-grid block,
-  then edit the title, the finding and the three links.
-  Delete any link you don't have (for example, a project with no slides).
+  HOW TO ADD A PROJECT
+  1. Copy the card below (from its first ":::" line to its last ":::" line).
+  2. Paste it inside a project-grid block, which is a wrapper that looks like this:
+       ::: {.project-grid}
+       ...cards go here...
+       :::
+  3. Fill in the title, the one-line finding and the three links.
+     Delete any link you don't have (for example, a project with no slides).
+  4. Delete the "coming soon" lines below once the first card is live.
 
-  Everything below is a PLACEHOLDER. Titles start with "TODO:" and every link points
-  to "#" (nowhere) until you replace it with a real address.
+  ::: {.project-card}
+  ### Project title {.project-title}
+
+  ::: {.finding}
+  One-line finding.
+  :::
+
+  ::: {.card-links}
+  [Report](report-url) [Slides](slides-url) [Code](code-url)
+  :::
+  :::
 -->
 
-::: {.project-grid}
+New projects will appear here as they are finished, each with a report, slides and code.
 
-::: {.project-card}
-### TODO: Project title one {.project-title}
-
-::: {.finding}
-TODO: one-line finding goes here.
-:::
-
-::: {.card-links}
-[Report](#) [Slides](#) [Code](#)
-:::
-:::
-
-::: {.project-card}
-### TODO: Project title two {.project-title}
-
-::: {.finding}
-TODO: one-line finding goes here.
-:::
-
-::: {.card-links}
-[Report](#) [Slides](#) [Code](#)
-:::
-:::
-
-::: {.project-card}
-### TODO: Project title three {.project-title}
-
-::: {.finding}
-TODO: one-line finding goes here.
-:::
-
-::: {.card-links}
-[Report](#) [Slides](#) [Code](#)
-:::
-:::
-
-:::
+First up: a Singapore emissions analysis and an A/B test readout.
