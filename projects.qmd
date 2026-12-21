@@ -40,6 +40,26 @@ Singapore's economy grew 6.7× between 1990 and 2022 while its CO2 emissions ros
 :::
 :::
 
+<!-- Haze project card. Same pattern as above, plus a thumbnail and a tag row.
+     Thumbnail: figure 08 of the haze project (copied, unchanged, into images/). -->
+::: {.project-card}
+![](images/haze-calendar-effect.png){.project-thumb fig-alt="Chart comparing each forecasting method's score over the whole of 2026 with its much lower score inside September"}
+
+### Can Singapore schools get advance warning of unhealthy haze? {.project-title}
+
+::: {.finding}
+A probability-based planning aid: it ranks haze seasons well but not individual days.
+:::
+
+::: {.card-tags}
+[Python]{.tag} [statistics]{.tag} [forecasting]{.tag} [Quarto]{.tag} [interactive dashboard]{.tag}
+:::
+
+::: {.card-links}
+[Live site](https://amanahmed1917.github.io/haze-early-warning/) [Dashboard](https://amanahmed1917.github.io/haze-early-warning/dashboard.html) [Report](https://amanahmed1917.github.io/haze-early-warning/report.html) [Slides](https://amanahmed1917.github.io/haze-early-warning/slides.html) [Code](https://github.com/amanahmed1917/haze-early-warning)
+:::
+:::
+
 :::
 
 More projects will appear here as they are finished, starting with an A/B test readout.

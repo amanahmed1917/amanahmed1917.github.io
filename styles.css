@@ -112,6 +112,33 @@ body .nav-footer a:hover { color: var(--teal-800); }
 }
 .card-links a:hover { background: var(--teal-700); color: #ffffff; }
 
+/* Card thumbnail: fits the card width, with a thin slate border */
+.project-card .project-thumb,
+.project-card img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--slate-200);
+  border-radius: 4px;
+  background: #ffffff;
+  margin: 0 0 0.75rem 0;
+}
+.project-card figure, .project-card .quarto-figure { margin: 0; }
+
+/* Tag row: small plain slate labels (not teal, so they don't look like links) */
+.project-card .card-tags { margin: 0 0 0.75rem 0; }
+.project-card .tag {
+  display: inline-block;
+  margin: 0 0.35rem 0.35rem 0;
+  padding: 0.05rem 0.55rem;
+  background: var(--slate-200);
+  border-radius: 4px;
+  color: var(--slate-700);
+  font-size: 0.8rem;
+}
+
+/* On phones, the link pills wrap onto new lines with a little space between rows */
+.card-links a { margin-bottom: 0.4rem; }
+
 /* ---- Buttons and placeholder notes ---- */
 .cv-button {
   display: inline-block;
