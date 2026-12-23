@@ -67,11 +67,14 @@ body .navbar .navbar-toggler { border-color: var(--slate-200); }
 body .nav-footer a { color: var(--teal-700); }
 body .nav-footer a:hover { color: var(--teal-800); }
 
-/* ---- Project cards ---- */
+/* ---- Project cards ----
+   Each card has five parts: picture, title, finding, tags, links. */
+
+/* Phone: one column. Wider screens: two equal columns (see "Two columns" below). */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
   margin: 1.5rem 0;
 }
 
@@ -80,55 +83,45 @@ body .nav-footer a:hover { color: var(--teal-800); }
   border: 1px solid var(--slate-200);
   border-left: 4px solid var(--teal-700);   /* the teal highlight */
   border-radius: 6px;
-  padding: 1.1rem 1.25rem;
+  padding: 1.25rem;
   display: flex;
   flex-direction: column;
+  gap: 0.75rem;               /* the same space between all five parts */
 }
 
-.project-card .project-title {
-  margin: 0 0 0.5rem 0;
-  font-size: 1.1rem;
-  border: 0;
-}
+/* Quarto wraps the title and everything after it in a <section>.
+   This makes the wrapper "invisible", so all five parts belong directly to the card. */
+.project-card > section { display: contents; }
 
-.project-card p { margin: 0 0 0.75rem 0; }
+.project-card p { margin: 0; }
 
-.project-card .finding { color: var(--slate-700); }
-
-.project-card .card-links {
-  margin-top: auto;           /* pins the links to the bottom of the card */
-  margin-bottom: 0;
-  font-size: 0.9rem;
-}
-
-.card-links a {
-  display: inline-block;
-  margin-right: 0.5rem;
-  padding: 0.15rem 0.7rem;
-  border: 1px solid var(--teal-700);
-  border-radius: 999px;
-  color: var(--teal-700);
-  text-decoration: none;
-}
-.card-links a:hover { background: var(--teal-700); color: #ffffff; }
-
-/* Card thumbnail: fits the card width, with a thin slate border */
-.project-card .project-thumb,
-.project-card img {
+/* Picture: every one gets the same 8:5 box. "contain" shows the whole picture, never cropped. */
+.project-card .project-thumb {
+  display: block;
   width: 100%;
-  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: contain;
   border: 1px solid var(--slate-200);
   border-radius: 4px;
   background: #ffffff;
-  margin: 0 0 0.75rem 0;
 }
-.project-card figure, .project-card .quarto-figure { margin: 0; }
+.project-card .project-thumb.off-white { background: #f7f7f5; }   /* same colour as the screenshot's own background */
 
-/* Tag row: small plain slate labels (not teal, so they don't look like links) */
-.project-card .card-tags { margin: 0 0 0.75rem 0; }
+.project-card .project-title {
+  margin: 0;
+  padding: 0;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  border: 0;
+}
+
+.project-card .finding { color: var(--slate-700); }
+.project-card .finding p { font-size: 1rem; line-height: 1.55; }   /* a little smaller than the title */
+
+/* Tags: small plain slate labels (not teal, so they don't look like links) */
+.project-card .card-tags p,
+.project-card .card-links p { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .project-card .tag {
-  display: inline-block;
-  margin: 0 0.35rem 0.35rem 0;
   padding: 0.05rem 0.55rem;
   background: var(--slate-200);
   border-radius: 4px;
@@ -136,8 +129,37 @@ body .nav-footer a:hover { color: var(--teal-800); }
   font-size: 0.8rem;
 }
 
-/* On phones, the link pills wrap onto new lines with a little space between rows */
-.card-links a { margin-bottom: 0.4rem; }
+/* Links: teal pills that wrap onto a new line when they run out of room */
+.card-links a {
+  padding: 0.15rem 0.7rem;
+  border: 1px solid var(--teal-700);
+  border-radius: 999px;
+  color: var(--teal-700);
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+.card-links a:hover { background: var(--teal-700); color: #ffffff; }
+
+/* Two columns. "subgrid" lets the two cards in a row share the same five rows,
+   so their titles, findings, tags and links start at the same height. */
+@media (min-width: 768px) {
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-card {
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+    align-content: start;
+  }
+}
+
+/* Projects page only: wider than the other pages, so the pictures are readable */
+@media (min-width: 992px) {
+  #quarto-content main.content:has(.project-grid) {
+    grid-column: screen-start / screen-end !important;
+    width: min(1080px, 100% - 3rem);
+    margin-inline: auto;
+  }
+}
 
 /* ---- Buttons and placeholder notes ---- */
 .cv-button {

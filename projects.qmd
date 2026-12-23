@@ -4,44 +4,97 @@ title: "Projects"
 
 <!--
   HOW TO ADD A PROJECT
+  Every card has the same five parts, in this order:
+  picture, title, finding, 3 to 5 tags, links.
   1. Copy the card below (from its first ":::" line to its last ":::" line).
-  2. Paste it inside a project-grid block, which is a wrapper that looks like this:
-       ::: {.project-grid}
-       ...cards go here...
-       :::
-  3. Fill in the title, the one-line finding and the three links.
-     Delete any link you don't have (for example, a project with no slides).
-  4. Delete the "coming soon" lines below once the first card is live.
+  2. Paste it inside the project-grid block, where you want it to appear.
+  3. Fill in the five parts. Put the picture in images/ and describe it in fig-alt.
+     If the picture is a screenshot with an off-white background, write
+     {.project-thumb .off-white ...} so the space around it matches.
+  4. Keep the links in this order: Live site, Dashboard, Report, Slides, Code.
+     Delete a link only if that page doesn't exist.
 
   ::: {.project-card}
+  ![](images/picture.png){.project-thumb fig-alt="What the picture shows"}
+
   ### Project title {.project-title}
 
   ::: {.finding}
-  One-line finding.
+  The finding, in one to three sentences.
+  :::
+
+  ::: {.card-tags}
+  [Python]{.tag} [second tag]{.tag} [third tag]{.tag}
   :::
 
   ::: {.card-links}
-  [Report](report-url) [Slides](slides-url) [Code](code-url)
+  [Live site](site-url) [Dashboard](dashboard-url) [Report](report-url) [Slides](slides-url) [Code](code-url)
   :::
   :::
 -->
 
 ::: {.project-grid}
 
+<!-- 1. HDB resale. Picture: the dashboard screenshot from the hdb-resale-brief project (copied, unchanged).
+     The backslash in S\$ makes Quarto print a normal dollar sign. -->
 ::: {.project-card}
+![](images/hdb-resale-dashboard.png){.project-thumb .off-white fig-alt="Dashboard showing that 20% of recent 4-room sales fit a S$600,000 budget and last long enough for a buyer aged 30, with a bar for each town and a map"}
+
+### Can you afford a flat that lasts? {.project-title}
+
+::: {.finding}
+S\$600,000 covers 41% of recent 4-room HDB resale sales, but only 20% also have enough lease for a 30-year-old buyer. An interactive dashboard, ten slides and a short report show where budget and lease meet.
+:::
+
+::: {.card-tags}
+[Python]{.tag} [housing data]{.tag} [Observable JS]{.tag} [interactive dashboard]{.tag}
+:::
+
+::: {.card-links}
+[Live site](https://amanahmed1917.github.io/hdb-resale-brief/) [Dashboard](https://amanahmed1917.github.io/hdb-resale-brief/dashboard.html) [Report](https://amanahmed1917.github.io/hdb-resale-brief/report.html) [Slides](https://amanahmed1917.github.io/hdb-resale-brief/slides.html) [Code](https://github.com/amanahmed1917/hdb-resale-brief)
+:::
+:::
+
+<!-- 2. A/B test. Picture: figures/tryit.png from the gate-test-readout project (copied, unchanged). -->
+::: {.project-card}
+![](images/gate-test-explore.png){.project-thumb .off-white fig-alt="Interactive page: of every 100 players who reached 20 rounds, 54.6 with the first gate at level 30 and 57.2 with it at level 40 reached 50 rounds. A curve shows gate 40's lead rising after 30 rounds, then fading"}
+
+### Does a later gate bring players back? {.project-title}
+
+::: {.finding}
+Moving a mobile game's first gate from level 30 to level 40 kept more players going for a while, but about 8 fewer in every 1,000 came back on day 7. Using a public practice dataset, I followed how far players got and explain why I'd keep the gate at level 30.
+:::
+
+::: {.card-tags}
+[Python]{.tag} [A/B testing]{.tag} [product analytics]{.tag} [interactive dashboard]{.tag}
+:::
+
+::: {.card-links}
+[Live site](https://amanahmed1917.github.io/gate-test-readout/) [Dashboard](https://amanahmed1917.github.io/gate-test-readout/tryit.html) [Report](https://amanahmed1917.github.io/gate-test-readout/memo.html) [Slides](https://amanahmed1917.github.io/gate-test-readout/slides.html) [Code](https://github.com/amanahmed1917/gate-test-readout)
+:::
+:::
+
+<!-- 3. Emissions. Picture: figures/fig2_decoupling.png from the singapore-emissions project (copied, unchanged).
+     No Dashboard link, because that project has no dashboard page. -->
+::: {.project-card}
+![](images/emissions-decoupling.png){.project-thumb fig-alt="Line chart indexed to 1990 = 100: by 2022 Singapore's GDP reaches 669, its population 186 and its CO2 emissions 110"}
+
 ### Singapore's emissions story in 8 charts {.project-title}
 
 ::: {.finding}
 Singapore's economy grew 6.7× between 1990 and 2022 while its CO2 emissions rose only 10%, taking it from the highest to the lowest CO2 per dollar of GDP among six ASEAN economies.
 :::
 
+::: {.card-tags}
+[Python]{.tag} [climate data]{.tag} [data visualisation]{.tag} [Quarto]{.tag}
+:::
+
 ::: {.card-links}
-[Report](https://amanahmed1917.github.io/singapore-emissions/report.html) [Slides](https://amanahmed1917.github.io/singapore-emissions/slides.html) [Code](https://github.com/amanahmed1917/singapore-emissions)
+[Live site](https://amanahmed1917.github.io/singapore-emissions/) [Report](https://amanahmed1917.github.io/singapore-emissions/report.html) [Slides](https://amanahmed1917.github.io/singapore-emissions/slides.html) [Code](https://github.com/amanahmed1917/singapore-emissions)
 :::
 :::
 
-<!-- Haze project card. Same pattern as above, plus a thumbnail and a tag row.
-     Thumbnail: figure 08 of the haze project (copied, unchanged, into images/). -->
+<!-- 4. Haze. Picture: figure 08 of the haze-early-warning project (copied, unchanged). -->
 ::: {.project-card}
 ![](images/haze-calendar-effect.png){.project-thumb fig-alt="Chart comparing each forecasting method's score over the whole of 2026 with its much lower score inside September"}
 
@@ -60,23 +113,4 @@ A probability-based planning aid: it ranks haze seasons well but not individual 
 :::
 :::
 
-<!-- HDB resale card. Same pattern as above, without a tag row.
-     Thumbnail: the dashboard screenshot from the hdb-resale-brief project (copied, unchanged, into images/).
-     The backslash in S\$ makes Quarto print a normal dollar sign. -->
-::: {.project-card}
-![](images/hdb-resale-dashboard.png){.project-thumb fig-alt="Dashboard showing that 20% of recent 4-room sales fit a S$600,000 budget and last long enough for a buyer aged 30, with a bar for each town and a map"}
-
-### Can you afford a flat that lasts? {.project-title}
-
-::: {.finding}
-S\$600,000 covers 41% of recent 4-room HDB resale sales, but only 20% also have enough lease for a 30-year-old buyer. An interactive dashboard, ten slides and a short report show where budget and lease meet. Built with Python, Quarto and Observable JS from public data.
 :::
-
-::: {.card-links}
-[Live site](https://amanahmed1917.github.io/hdb-resale-brief/) [Code](https://github.com/amanahmed1917/hdb-resale-brief)
-:::
-:::
-
-:::
-
-More projects will appear here as they are finished, starting with an A/B test readout.
