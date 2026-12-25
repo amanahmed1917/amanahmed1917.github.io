@@ -35,6 +35,26 @@ title: "Projects"
 
 ::: {.project-grid}
 
+<!-- Carbon ranking. Picture: figures/home.png from the sgx-emissions-benchmark project (copied, and cropped to 8:5).
+     No Dashboard or Slides link, because that project has neither page. "Check a pair" opens the tool on its home page. -->
+::: {.project-card}
+![](images/carbon-ranking-home.png){.project-thumb fig-alt="Interactive page: DBS has the lowest emissions for every S$1 million of income by the local grid, and UOB has the lowest by contracts bought"}
+
+### Can you rank companies on carbon? {.project-title}
+
+::: {.finding}
+Singapore's companies can count the same electricity two ways. On one count, DBS is 58% below UOB. On the other, UOB is 56% below DBS. I built an interactive tool from 13 companies' reports that shows when a ranking holds, what would undo it, and when not to rank at all.
+:::
+
+::: {.card-tags}
+[Python]{.tag} [ESG data]{.tag} [JavaScript]{.tag} [interactive tool]{.tag}
+:::
+
+::: {.card-links}
+[Live site](https://amanahmed1917.github.io/sgx-emissions-benchmark/) [Check a pair](https://amanahmed1917.github.io/sgx-emissions-benchmark/#check) [Report](https://amanahmed1917.github.io/sgx-emissions-benchmark/report.pdf) [Code](https://github.com/amanahmed1917/sgx-emissions-benchmark)
+:::
+:::
+
 <!-- 1. HDB resale. Picture: the dashboard screenshot from the hdb-resale-brief project (copied, unchanged).
      The backslash in S\$ makes Quarto print a normal dollar sign. -->
 ::: {.project-card}
