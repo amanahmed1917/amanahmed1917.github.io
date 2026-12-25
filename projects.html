@@ -171,6 +171,23 @@ ul.task-list li input[type="checkbox"] {
   :::
 -->
 <div class="project-grid">
+<!-- Carbon ranking. Picture: figures/home.png from the sgx-emissions-benchmark project (copied, and cropped to 8:5).
+     No Dashboard or Slides link, because that project has neither page. "Check a pair" opens the tool on its home page. -->
+<div class="project-card">
+<p><img src="images/carbon-ranking-home.png" class="project-thumb img-fluid" alt="Interactive page: DBS has the lowest emissions for every S$1 million of income by the local grid, and UOB has the lowest by contracts bought"></p>
+<section id="can-you-rank-companies-on-carbon" class="level3 project-title">
+<h3 class="project-title" data-anchor-id="can-you-rank-companies-on-carbon">Can you rank companies on carbon?</h3>
+<div class="finding">
+<p>Singapore’s companies can count the same electricity two ways. On one count, DBS is 58% below UOB. On the other, UOB is 56% below DBS. I built an interactive tool from 13 companies’ reports that shows when a ranking holds, what would undo it, and when not to rank at all.</p>
+</div>
+<div class="card-tags">
+<p><span class="tag">Python</span> <span class="tag">ESG data</span> <span class="tag">JavaScript</span> <span class="tag">interactive tool</span></p>
+</div>
+<div class="card-links">
+<p><a href="https://amanahmed1917.github.io/sgx-emissions-benchmark/">Live site</a> <a href="https://amanahmed1917.github.io/sgx-emissions-benchmark/#check">Check a pair</a> <a href="https://amanahmed1917.github.io/sgx-emissions-benchmark/report.pdf">Report</a> <a href="https://github.com/amanahmed1917/sgx-emissions-benchmark">Code</a></p>
+</div>
+</section>
+</div>
 <!-- 1. HDB resale. Picture: the dashboard screenshot from the hdb-resale-brief project (copied, unchanged).
      The backslash in S\$ makes Quarto print a normal dollar sign. -->
 <div class="project-card">
@@ -308,7 +325,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/amanahmed1917\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
